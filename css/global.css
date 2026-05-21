@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-global);
+    color: var(--color-text);
+}
+
+h1, h2, h3 {
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+h1 {
+    font-size: 60px;
+}
+
+h2 {
+    font-size: 36px;
+}
+
+.container {
+    max-width: 1222px;
+    margin: 0 auto;
+}
+
+.header {
+    position: fixed;
+    width: 100%;
+    padding-top: 26px;
+    z-index: 2;
+}
+
+.footer {
+    background-color: var(--color-bg);
+    padding-top: 40px;
+    padding-bottom: 72px;
+}
+
+.footer p {
+    opacity: 0.6;
+}

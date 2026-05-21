@@ -1,0 +1,12 @@
+:root {
+    --color-primary: #FBCE51;
+    --color-secondary: #1F1F1F;
+    --color-accent: #F54932;
+    --color-bg: #E9DED4;
+    --color-text: #313131;
+    --color-blue: #3057A2;
+    --color-white: #ffffff;
+    --color-gray: #D0D0D0;
+    --font-global: 'Golos';
+    --font-title: 'Merriweather';
+}

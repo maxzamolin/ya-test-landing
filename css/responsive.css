@@ -1,0 +1,241 @@
+@media (min-width: 800px) and (max-width: 1200px) {
+    .container {
+        padding: 0 20px;
+    }
+    .about_title {
+        max-width: 600px;
+    }
+    .steps_item {
+        background-size: calc(100% + 500px);
+    }
+    .steps_list::after {
+        display: none;
+    }
+}
+@media (max-width: 768px) {
+    h1 {
+        font-size: 36px;
+    }
+    h2 {
+        font-size: 28px;
+    }
+    .link {
+        font-size: 18px;
+    }
+    .container {
+        padding: 0 20px;
+    }
+    .btn {
+        padding: 12px 20px;
+    }
+    .title span {
+        display: inline;
+    }
+    .slider_btn {
+        width: 36px;
+        height: 36px;
+    }
+    .footer {
+        padding-bottom: 60px;
+    }
+    .hero {
+        height: 774px;
+        background-image: url(/images/hero-bg_mobile.png);
+        background-size: 887px;
+        background-position: 79% 24rem;
+    }
+    .hero .hero_content {
+        padding-top: 18px;
+    }
+    .hero .logo {
+        max-width: 213px;
+    }
+    .hero .hero_title {
+        margin-top: 2.5rem;
+    }
+    .hero p {
+        text-align: start;
+    }
+    .hero_btns {
+        flex-direction: column;
+        margin-top: 2rem;
+    }
+    .hero_btns .btn span {
+        display: inline;
+    }
+    .hero_btns .btn-outline {
+        background: var(--color-white);
+        border-color: var(--color-white);
+    }
+    .ticker {
+        padding: 10px 0;
+    }
+    .ticker_item {
+        font-size: 1rem;
+    }
+    .about {
+        padding-top: 3rem;
+    }
+    .about_image {
+        display: none;
+    }
+    .about .about_image-mobile {
+        display: block;
+        height: 212px;
+        margin: 1.5rem 0;
+    }
+    .event {
+        padding-top: 48px;
+        overflow: hidden;
+    }
+    .event .container {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    .event .event_image {
+        max-width: 100%;
+    }
+    .event .event_image img {
+        width: calc(100% + 40px);
+        top: -12px;
+        left: -12px;
+    }
+    .event .event_details {
+        grid-template-columns: 1fr;
+    }
+    .event .event_detail:nth-child(even) {
+        border: none;
+        padding: 0;
+        margin-top: 12px;
+    }
+    .event .event_detail:nth-child(even):not(:last-child) {
+        padding-bottom: 1rem;
+    }
+    .event .event_detail:nth-child(odd):not(:first-child) {
+        padding-top: 1rem;
+    }
+    .event .event_detail:nth-child(odd) {
+        padding: 0;
+    }
+    .steps {
+        padding-top: 120px;
+    }
+    .steps_text {
+        font-size: 18px;
+    }
+    .steps_title .link {
+        margin-left: 0;
+        margin-top: 12px;
+    }
+    .steps .slider-pagination {
+        display: flex;
+    }
+    .steps .steps_list {
+        display: flex;
+        transition: 0.3s;
+        margin-top: 148px;
+    }
+    .steps_list::after {
+        content: none;
+        top: -130px;
+        right: 0;
+        bottom: auto;
+        width: 100%;
+        max-width: 375px;
+    }
+    .steps .container {
+        overflow: hidden;
+        position: relative;
+    }
+    .steps .container::before {
+        content: '';
+        display: block;
+        background-image: url(/images/airplane.png);
+        background-size: contain;
+        background-repeat: no-repeat;
+        top: 220px;
+        right: 0;
+        bottom: auto;
+        width: 100%;
+        max-width: 375px;
+        height: 140px;
+        position: absolute;
+        transform: rotate(-15deg);
+        z-index: 1;
+    }
+    .steps_slide {
+        width: 100%;
+        min-width: 100%;
+        flex: 0 0 calc((100% - 20px) / 3);
+        transition: 0.3s;
+        background-image: url(/images/step-bg.png);
+        background-size: calc(100% + 500px);
+        background-position: center;
+        background-repeat: no-repeat;
+        position: relative;
+        padding: 68px 0px 34px 0px;
+    }
+    .steps_slide::before {
+        content: '';
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        background-image: url('/images/hero-texture.png');
+        background-size: cover;
+        mix-blend-mode: color-burn;
+        opacity: 1;
+    }
+    .steps_slide:nth-child(1), .steps_slide:nth-child(3) {
+        display: flex;
+        flex-direction: column;
+        gap: 28px;
+    }
+    .steps_item {
+        background: none;
+        padding: 0 20px;
+    }
+    .steps_item::before {
+        content: none;
+    }
+    .steps .steps_title h2, .players .players_title {
+        font-size: 36px;
+    }
+    .players {
+        padding-top: 120px;
+        padding-bottom: 100px;
+    }
+    .players .container {
+        justify-content: center;
+    }
+    .players_title {
+        width: 100%;
+    }
+    .players .slider-pagination {
+        order: 3;
+    }
+    .players_slider {
+        margin: 40px 0 58px;
+        gap: 40px;
+    }
+    .player {
+        flex: 0 0 calc((100% - 40px) / 3);
+        padding: 0;
+        min-width: 100%;
+    }
+    .player .btn {
+        padding: 8px 12px;
+        line-height: 1;
+    }
+    .player_avatar {
+        width: 244px;
+        height: 244px;
+    }
+}
+
+@media (min-width: 1600px) {
+    .hero {
+        background-size: contain;
+    }
+}

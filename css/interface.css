@@ -1,0 +1,139 @@
+.btn {
+    padding: 14px 20px;
+    text-align: center;
+    font-size: 1rem;
+    border: 2px solid;
+    border-radius: 66px;
+    text-decoration: none;
+    line-height: 1.3;
+    transition: 0.3s;
+}
+
+.btn-dark {
+    color: var(--color-white);
+    background-color: var(--color-secondary);
+    border-color: var(--color-secondary);
+}
+
+.btn-dark:hover {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--color-secondary);
+}
+
+.btn-outline {
+    background-color: transparent;
+    border-color: var(--color-secondary);
+    color: var(--color-secondary);
+}
+
+.btn-outline:hover {
+    color: var(--color-white);
+    background-color: var(--color-secondary);
+    border-color: var(--color-secondary);
+}
+
+.btn-player {
+    padding: 8px 12px;
+    border-color: var(--color-blue);
+    color: var(--color-blue);
+    border-width: 1px;
+}
+
+.btn-player:hover {
+    background-color: var(--color-blue);
+    color: var(--color-white);
+}
+
+.title {
+    text-transform: uppercase;
+}
+
+.color-accent {
+    color: var(--color-accent);
+}
+
+.text-through {
+    text-decoration: line-through;
+    text-decoration-color: var(--color-accent);
+}
+
+.link {
+    color: var(--color-blue);
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.slider-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+.slider_btn {
+    background-color: var(--color-text);
+    border: none;
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.slider_btn:not(.slider-btn--disabled):hover {
+    cursor: pointer;
+    background-color: var(--color-primary);
+}
+
+.slider-btn--disabled {
+    background-color: var(--color-gray);
+}
+
+.ticker {
+    overflow: hidden;
+    background-color: var(--color-accent);
+    padding: 18px 0;
+    display: flex;
+}
+
+.ticker_content {
+    display: flex;
+    animation: marquee 15s linear infinite;
+}
+
+.ticker_item {
+    text-transform: uppercase;
+    color: var(--color-white);
+    font-family: var(--font-title);
+    font-size: 22px;
+    line-height: 1.1;
+    display: flex;
+    white-space: nowrap;
+    
+}
+
+.ticker_item::after {
+    content: "";
+    display: block;
+    background: var(--color-white);
+    border-radius: 50%;
+    width: 6px;
+    height: 6px;
+    margin: auto 12px;
+}
+
+.texture::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-image: url('/images/hero-texture.png');
+    background-size: cover;
+    mix-blend-mode: color-burn;
+    opacity: 1;
+}
